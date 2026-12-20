@@ -1,4 +1,4 @@
-package com.denis.pedidos_api;
+package com.denis.pedidos.api;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.denis.pedidos_api;
+package com.denis.pedidos.api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
